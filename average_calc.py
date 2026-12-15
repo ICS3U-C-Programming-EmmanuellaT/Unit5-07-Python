@@ -6,8 +6,8 @@
 # and prints out the result of the operation
 
 import random
-import constants
 
+import constants
 
 def main():
 
