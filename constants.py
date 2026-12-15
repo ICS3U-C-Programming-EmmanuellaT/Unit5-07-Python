@@ -4,5 +4,5 @@
 # this file is used to declare constants for the average_calc.py program
 
 MAX_ARRAY_SIZE = 10
-MIN_NUM = 1
+MIN_NUM = 0
 MAX_NUM = 100

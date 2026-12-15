@@ -9,6 +9,7 @@ import random
 
 import constants
 
+
 def main():
 
     # Declare a list of integers
@@ -16,7 +17,7 @@ def main():
 
     # Generate 10 random numbers between 1 and 100 and store them
     for _ in range(constants.MAX_ARRAY_SIZE):
-        num = random.randint(constants.MIN_NUM + 1, constants.MAX_NUM)
+        num = random.randint(constants.MIN_NUM, constants.MAX_NUM)
         list_of_int.append(num)
 
     # Print the numbers to the console
